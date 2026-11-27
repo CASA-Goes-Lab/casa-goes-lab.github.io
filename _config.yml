@@ -5,6 +5,9 @@ baseurl: ""
 permalink: pretty
 
 collections:
+  projects:
+    output: true
+    permalink: /research/:name/
   team:
     output: false
   news:
@@ -15,6 +18,11 @@ defaults:
       path: ""
     values:
       layout: page
+  - scope:
+      path: ""
+      type: projects
+    values:
+      layout: project
 
 exclude:
   - _archive

@@ -95,6 +95,59 @@ main {
   padding-block: 2rem 4rem;
 }
 
+.project-site {
+  background: #eef3f8;
+}
+
+.project-page {
+  margin-block: 2rem 4rem;
+  padding: clamp(1.25rem, 4vw, 3rem);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: #fff;
+}
+
+.project-heading {
+  text-align: center;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.project-byline {
+  line-height: 1.8;
+}
+
+.project-body {
+  width: 100%;
+  margin-inline: auto;
+}
+
+.project-body img {
+  margin-inline: auto;
+}
+
+.project-body p:has(> img) + p:has(> em:only-child) {
+  text-align: center;
+}
+
+.project-body h2 {
+  margin-top: 2.5rem;
+}
+
+.project-body table {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+  border-collapse: collapse;
+  margin-bottom: 1.25rem;
+}
+
+.project-body th,
+.project-body td {
+  border-bottom: 1px solid var(--border);
+  padding: 0.6rem;
+}
+
 .skip-link {
   position: absolute;
   top: -10rem;
@@ -109,6 +162,10 @@ main {
 }
 
 /* Shared header and footer */
+.site-header-band {
+  background: #fff;
+}
+
 .site-header {
   width: 90%;
   max-width: none;
@@ -342,6 +399,73 @@ nav a[aria-current='page'] {
   box-shadow: 0 2px 2px #0000001a;
 }
 
+.project-grid li > a {
+  display: grid;
+  place-items: center;
+  align-self: stretch;
+  width: 100%;
+  color: var(--navy);
+}
+
+.research-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2rem;
+  padding: 0;
+  margin: 2rem 0;
+  list-style: none;
+}
+
+.research-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: #fff;
+  color: var(--text);
+  box-shadow: 0 3px 12px #001e440a;
+}
+
+.research-card:hover,
+.research-card:focus-visible {
+  border-color: var(--navy);
+  text-decoration: none;
+}
+
+.research-card-image {
+  width: 100%;
+  height: 210px;
+  object-fit: contain;
+  padding: 1rem;
+  background: #eef3f8;
+}
+
+.research-card-content {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  padding: 1.5rem;
+}
+
+.research-card h2 {
+  font-size: 1.6rem;
+  color: var(--navy);
+}
+
+.research-card-author {
+  font-weight: 700;
+}
+
+.research-card-link {
+  margin-top: auto;
+  color: var(--navy);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
 /* Team and alumni */
 .team-gallery {
   position: relative;
@@ -513,6 +637,10 @@ nav a[aria-current='page'] {
 
 /* Responsive layouts without a menu script or fixed-width wrappers. */
 @media (max-width: 767px) {
+  .research-grid {
+    grid-template-columns: 1fr;
+  }
+
   .site-header {
     justify-content: center;
   }

@@ -1,0 +1,10 @@
+---
+layout: default
+---
+<header class="project-heading">
+<h1>{{ page.title | escape }}</h1>
+<p class="project-byline">By {{ page.author | escape }}{% if page.contributors and page.contributors.size > 0 %}<br>Contributors: {{ page.contributors | join: ', ' | escape }}{% endif %}</p>
+</header>
+<article class="project-body" aria-label="Research overview">
+{{ content }}
+</article>
