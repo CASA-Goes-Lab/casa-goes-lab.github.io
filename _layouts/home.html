@@ -12,7 +12,12 @@ layout: default
   <h2 id="projects-title">Recent Projects</h2>
   <ul class="project-grid">
     {% for project in page.projects %}
+    {% if project.project %}
+    {% assign project_entry = site.projects | where: 'slug', project.project | first %}
+    <li><a href="{{ project_entry.url | relative_url }}">{{ project_entry.title | escape }}</a></li>
+    {% else %}
     <li>{{ project | escape }}</li>
+    {% endif %}
     {% endfor %}
   </ul>
 </section>

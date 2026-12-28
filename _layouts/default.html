@@ -8,10 +8,12 @@
     <link rel="icon" type="image/ico" href="{{ '/images/logo/CasaGoesLogo.ico' | relative_url }}"> 
     <link rel="stylesheet" href="{{ '/styles/main.css' | relative_url }}">
   </head>
-  <body>
+  <body{% if page.layout == 'project' %} class="project-site"{% endif %}>
     <a class="skip-link" href="#main">Skip to content</a>
-    {% include header.html %}
-    <main id="main" class="{% if page.layout == 'home' %}home{% else %}container page-content{% endif %}" tabindex="-1">
+    <div class="site-header-band">
+      {% include header.html %}
+    </div>
+    <main id="main" class="{% if page.layout == 'home' %}home{% else %}container page-content{% if page.layout == 'project' %} project-page{% endif %}{% endif %}" tabindex="-1">
       {{ content }}
     </main>
     {% include footer.html %}

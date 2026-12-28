@@ -5,6 +5,11 @@ baseurl: ""
 permalink: pretty
 
 collections:
+  # Research project pages are hidden for now; set output to true (and restore
+  # pages/research.md and the first project in pages/index.md) to publish them.
+  projects:
+    output: false
+    permalink: /research/:name/
   team:
     output: false
   news:
@@ -15,6 +20,11 @@ defaults:
       path: ""
     values:
       layout: page
+  - scope:
+      path: ""
+      type: projects
+    values:
+      layout: project
 
 # Publications page: export BibTeX from Google Scholar into this file.
 # Authors on the Team page (current and alumni) are shown in bold; list
