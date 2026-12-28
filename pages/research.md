@@ -3,6 +3,9 @@ title: Research
 layout: page
 permalink: /research/
 ---
+UNDER CONSTRUCTION
+
+{% comment %} Project cards, hidden until the project pages are published (see _config.yml).
 <ul class="research-grid">
   {% for project in site.projects %}
   <li>
@@ -20,3 +23,4 @@ permalink: /research/
   </li>
   {% endfor %}
 </ul>
+{% endcomment %}

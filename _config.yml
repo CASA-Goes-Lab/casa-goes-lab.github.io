@@ -5,8 +5,10 @@ baseurl: ""
 permalink: pretty
 
 collections:
+  # Research project pages are hidden for now; set output to true (and restore
+  # pages/research.md and the first project in pages/index.md) to publish them.
   projects:
-    output: true
+    output: false
     permalink: /research/:name/
   team:
     output: false

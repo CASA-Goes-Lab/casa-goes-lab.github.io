@@ -7,7 +7,7 @@ tagline:
   - with Assurances
 mission_title: Casa Góes Lab Mission
 projects:
-  - project: safe-when-the-system-deviates
+  - Security of Critical Systems
   - Robustness of Discrete Systems
   - Learning from Demonstrations with Uncertainty
 ---
