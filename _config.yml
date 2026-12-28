@@ -24,6 +24,18 @@ defaults:
     values:
       layout: project
 
+# Publications page: export BibTeX from Google Scholar into this file.
+# Authors on the Team page (current and alumni) are shown in bold; list
+# anyone else to bold under `highlight` as "First Last".
+publications:
+  bibliography: _bibliography/publications.bib
+  # scripts/update_publications.rb adds new works by this OpenAlex author.
+  openalex_author: A5069939622
+  highlight: []
+
+# Lab News on the home page only shows posts from the last `news_months` months.
+news_months: 9
+
 exclude:
   - _archive
   - vendor
@@ -34,3 +46,4 @@ exclude:
   - Gemfile.lock
   - Dockerfile
   - docker-compose.yml
+  - scripts
